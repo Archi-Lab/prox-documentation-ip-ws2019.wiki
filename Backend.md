@@ -14,10 +14,11 @@ Des Weiteren lässt sich eine MongoDB frei nach oben skalieren, die Datenbank k�
 
 RDBMS wie zum Beispiel MySQL und Oracle sind bewährte und weit verbreitete Lösungen für Datenstrukturen, welche sich im Nachhinein nicht großartig verändern. Ebenfalls von Vorteil ist die starke Abfragesprache(Queries) der RDBMS, welche, natürlich je nach Komplexität der Anfrage und Datenbestand, zuverlässig und schnell die benötigten Informationen liefern.
 
-Ein weiterer persönlicher Vorteil unseres Teams von RDBMS ist die vorhandene Erfahrung in der Arbeit mit diesen. Die Weiteren Microservices von Prox nutzen - Stand Januar 2019 - ebenfalls alle ein RDBMS.
+Ein weiterer persönlicher Vorteil unseres Teams von RDBMS ist die vorhandene Erfahrung in der Arbeit mit diesen. 
+Zu guter letzt ist zu erwähnen, dass die weiteren Microservices von Prox ebenfalls ein RDBMS verwenden (Stand Januar 2019). Sollte also in Zukunft jemand aus einem anderen Service Wartunsgarbeiten oder Anpsassungen durchführen müssen, kommt er in eine vertraute Architektur und muss sich nicht in ein anderes Datenbanksystem einarbeiten. 
 
 ### Fazit
 
-Die größten Vorteile einer NoSQL Datenbank lassen sich in unserem Projekt nicht nutzen, da wir eine bekannte, sich nach Fertigstellung des Projektes nicht mehr großartig verändernde Datenstruktur ausgearbeitet haben. Des Weiteren wird die Menge an Daten nach der Einführungsphase ebenfalls stabil bleiben und nicht höher skaliert oder gar auf ein Mehrrechner-Datenbanksystem skaliert werden müssen. 
+Die größten Vorteile einer NoSQL Datenbank lassen sich in diesem Projekt nicht nutzen, da eine bekannte, sich nach Fertigstellung des Projektes nicht mehr großartig verändernde Datenstruktur ausgearbeitet wurde. Des Weiteren wird die Menge an Daten nach der Einführungsphase ebenfalls stabil bleiben und nicht höher skaliert oder gar auf ein Mehrrechner-Datenbanksystem skaliert werden müssen. 
 
-Auf Grunde dessen scheint eine Relationale Datenbank die geeignetere Wahl zu sein.
+Auf Grunde dessen wurde entschlossen, eine Relationale Datenbank zu verwenden.
