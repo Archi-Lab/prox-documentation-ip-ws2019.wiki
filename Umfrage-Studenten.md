@@ -15,7 +15,7 @@ Auch hier möchten die meisten Studenten Informationen zum Raum und Sprechzeiten
 Die Verlinkung zur privaten Webseite ist nicht unbedingt nötig, kann jedoch bei genug Platz miteingebaut werden.
 ## Forschungsinteressen:
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/5.Forschungsinteressen.png)  
-Die Forschungsinteressen der Professoren sind wichtig. Dadurch kann man leicht feststellen, ob die Interessen gleich sind.
+Die Forschungsinteressen der Professoren sind wichtig. Dadurch kann man leicht feststellen, ob diese übereinstimmen.
 ## Angebotene Projekte
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/6.angebotene_Projekte.png)  
 Es ist nötig zu wissen, ob ein Professor ein Projekt anbietet. Selbstverständlich wird der Punkt mit aufgenommen.
@@ -37,4 +37,4 @@ Die Sicht für Professoren ist am wichtigsten. Ein Student muss nicht das Profil
 Die Befragten möchten am liebsten über den bereits existierenen Webmail Account mit dem Professor kommunizieren.  
   
 ## **Fazit:**
-Die großen Überraschungen sind in der Umfrage ausgeblieben. Die wichigsten Informationen möchten die Studenten sehen. Einzig das knapp die Hälfte der Befragten eine Profilseite anlegen möchten, überrascht etwas. Die Profilseite für Studenten bringt ihnen keinen großen Mehrwert. Einzig wenn die Professoren gezielt nach Studenten suchen, werden Profilseiten mit verschiedenen Informationen über den jeweiligen Student interessant.
+Die großen Überraschungen sind in der Umfrage ausgeblieben. Die wichtigsten Informationen möchten die Studenten sehen. Einzig das knapp die Hälfte der Befragten eine Profilseite anlegen möchten, überrascht etwas. Die Profilseite für Studenten bringt ihnen keinen großen Mehrwert. Einzig wenn die Professoren gezielt nach Studenten suchen, werden Profilseiten mit verschiedenen Informationen über den jeweiligen Student interessant.
