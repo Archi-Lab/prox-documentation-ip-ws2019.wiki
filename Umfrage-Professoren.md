@@ -93,10 +93,10 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
   
 **Dozent 1:**
 * Ja, wenn ein Projekt bald starten soll und es bislang keine Interessenten gibt
-* * dann folgende Angaben erwünscht: 
-* * * Studiengang und Schwerpunkt
-* * * Interessen des Studierenden
-* * * evtl. Noten der relevanten Module  
+  * dann folgende Angaben erwünscht: 
+    * Studiengang und Schwerpunkt
+    * Interessen des Studierenden
+    * evtl. Noten der relevanten Module  
   
 **Dozent 2:**
 * Nein, ich würde nicht aktiv suchen wollen  
@@ -121,7 +121,7 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
   
 **Dozent 1:**
 * Abgeschlossene Projekte wären sinnvoll
-* * eventuell mit Ergebnissen in Form von Bildern o.Ä.
+  * eventuell mit Ergebnissen in Form von Bildern o.Ä.
 * Feedback Funktion mit vorgegebenen Antwortmöglichkeiten für abgeschlossene Projekte  
   
 **Dozent 2:**
@@ -129,7 +129,7 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
   
 **Dozent 3:**
 * Wichtig
-* * gibt einen guten Überblick, ob man als Betreuer „der Passende“ ist
+  * gibt einen guten Überblick, ob man als Betreuer „der Passende“ ist
   
 **Dozent 4:**
 * Dokumentation der Ergebnisse bei abgeschlossenen Projekten
