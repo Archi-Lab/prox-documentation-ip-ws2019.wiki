@@ -14,11 +14,11 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
   
 **Dozent 3:**
 * Pro:
-* * Wenn es gut funktioniert
-* * wenn man viele Studenten damit erreicht
-* * wenn es einen guten Grund für die Nutzung gibt
+  * Wenn es gut funktioniert
+  * wenn man viele Studenten damit erreicht
+  * wenn es einen guten Grund für die Nutzung gibt
 * Contra:
-* * wenn es länger dauert ein Projekt anzulegen, als einen Zettel zu drucken und ans Brett zu hängen  
+  * wenn es länger dauert ein Projekt anzulegen, als einen Zettel zu drucken und ans Brett zu hängen  
   
 **Dozent 4:**
 * Sichtbarkeit (Selbstmarketing)
