@@ -1,9 +1,21 @@
-# Wireframe  
-Um die erworbenen Informationen aus der Studentenbefragung und den Interviews mit den Dozenten zu visualisieren, fertigten wir ein Wirframe an. 
-(Bild erste Version)
-
-![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Wireframe%201.0.PNG)
-
-In einem Klickprototypen, der im Rahmen einer Bachelorarbeit erstellt wurde und [hier](https://www.figma.com/proto/K42Q8UIOjjF2LNKtWbokgyUE/PROX?node-id=52%3A0&scaling=contain) zu finden ist, werden auf der Profilseite ausschließlich die Projekte des Professors angezeigt. 
-
-Wir haben uns dazu entschieden, Informationen zur Person hinzuzufügen. Die Entscheidung begründen wir darin, da Studierende und externe Firmen auf die Profilseite zugreifen können sollen und somit wissen, um welchen Professor es sich handelt.
+# Wireframe Dozentenseite  
+Um die erworbenen Informationen aus der Studentenbefragung und den Interviews mit den Dozenten zu visualisieren, fertigten wir ein Wirframe an. Dieses Wireframe bezieht sich einzig auf die Profilseite eines Dozenten / Professoren.  
+![Abb 1: Wireframe für die Dozentenseite. Version 1.0](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Wireframe%201.0.PNG)  
+  
+Die erste Version des Wireframes wird den Befragten vorgelegt. Dadurch soll nochmal ein Feedback zum Wireframe erhalten werden. Anschließend wird die finale Fassung des Wireframes erstellt. Die erneute Befragung muss durchgeführt werden, da es keinen Referenz Prototypen gibt.  
+[Prototyp 2.0]  
+[Verbesserungen des Wireframes erklären] 
+## Wireframe Studentenseite
+Die Profilseite eines Studenten muss man in zwei Sichten einteilen. Einmal in die Sicht für andere Studenten bzw. für Professoren / Dozenten, sowie in die Sicht für die eigene Profilseite. Zunächst wird die Sicht für Professoren und anderen Studenten aufgezeigt. Anschließend die Sicht für die eigene Profilseite.  
+## Wireframe Studentenseite (Sicht für Professoren / Studenten)
+Auch hier beziehen wir die erste Version des Wireframes auf die Informationen aus den Interviews und der Studentenbefragung.  
+[Wireframe Version 1.0]  
+Über dieses Wireframe wird ebenfalls erneut Feedback von den Befragten eingeholt. Im nächsten Schritt wird die finale Fassung für die Profilsicht erstellt.  
+[Wireframe Version 2.0]
+## Wireframe Studentenseite (Sicht auf die eigene Profilseite)
+Wie bereits oben beschrieben, bezieht sich das Wireframe auf die Informationen aus den Interviews mit den Professoren und der Studentenbefragung.  
+[Wireframe Version 1.0]  
+Jedoch werden wir für das Feedback bei dieser Ansicht nun auf einen bereits erstellten Klickprototypen, der im Rahmen einer Bachelorarbeit erstellt wurde und [hier](https://www.figma.com/proto/K42Q8UIOjjF2LNKtWbokgyUE/PROX?node-id=52%3A0&scaling=contain) zu finden ist, zurückgreifen. Damit ergibt sich folgendes finales Wireframe.  
+[Wireframe Version 2.0]  
+Im Großen und Ganzen haben wir den Klickprototypen soweit übernommen. Zwei Änderungen wurden jedoch eingefügt. Der Sprechkundenkalender vom jeweiligen Ansprechpartner wurde entfernt, da man den jeweiligen Ansprechpartner per E-Mail anschreiben muss. Dadurch erhält man einen neuen Termin. Die Sprinttermine werden vorher von beiden Seiten abgeklärt und eingefügt.  
+Außerdem wurde ein Button "Profilinformationen bearbeiten" eingefügt. Damit kann ein Student seine Profilinformationen  ändern. Dies ist wichtig, da man ansonsten nur einmal die eigenen Daten eingeben kann.
