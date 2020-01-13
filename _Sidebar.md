@@ -2,7 +2,7 @@
 1. [Umfrage Studenten](umfragestudenten)
 2. [Umfrage Professoren](umfrageprofessoren)
 3. [Wireframe](wireframe)  
-  3.1. [Wireframe Dozentenseite](#wireframedozentenseite)  
+  3.1. [Wireframe Dozentenseite](##wireframedozentenseite)  
   3.2. [Wireframe Studentenseite](#wireframestudentenseite)  
     3.2.1. [Sicht für Professoren](#sichtfürprofessoren)  
     3.2.2. [Sicht auf die eigene Profilseite](#sichtaufdieeigeneprofilseite)  
