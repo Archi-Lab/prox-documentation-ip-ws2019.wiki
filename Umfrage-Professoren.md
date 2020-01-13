@@ -29,6 +29,10 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 **Dozent 5:**
 * Projektbörse ist nützlich  
   
+**Dozent 6:**  
+* größere Reichweite
+* Überblick über Studenten (ob sie geeignet sind)
+
 **Ranking:**
 1. Reichweite vergrößern
 2. Standard und zentrale Anlaufstelle
@@ -59,9 +63,18 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 **Dozent 5:**
 * Doppelte Daten wären eher nervig (siehe TH Köln Personenseiten)  
   
+**Dozent 6:**  
+* kurze Berichte von anderen Studenten von alten Projekten (Feedback)
+* Spezifikation des Professors (Forschungsinteressen)
+* Wie stelle ich mir das Arbeiten vor (Zeit vom Professor)
+* Feedback Projektunabhängig
+  * Das möchte Professor X…
+  * Das geht nicht beim Professor X…
+  
 **Ranking:**
 1. Persönliche Daten
-2. Lehrmodule / Bereich der Tätigkeit / Interessengebiete
+2. Bereich der Tätigkeit
+2. Lehrmodule / Interessengebiete
   
 ## Frage 3: Welchen Aufwand möchten Sie betreiben, um Ihr Profil aktuell zu halten?  
   
@@ -84,6 +97,10 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 **Dozent 5:**
 * Initial 15-30 Minuten
 * 15-30 Minuten pflege im Semester  
+  
+**Dozent 6:**
+* Einmal erzeugen
+  * Einmal viel Aufwand, danach gar nicht mehr
   
 **Ranking:**
 1. Initial 10-45 Minuten (daher nur eine kurze Zeit)
@@ -112,6 +129,11 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 * Wenn ich eine Arbeit besonders bewerben möchte, würde ich auch aktiv nach Interessenten suchen.
 * Zeitrahmen von 15 min  
   
+**Dozent 6:**
+* Ja
+  * Projekte benötigen Studenten mit einem bestimmten Profil
+  * Studenten sind sehr vielschichtig und nicht alle geeignet. Wenn die Kernkompetenzen fehlen ist der Student nicht der richtige
+  
 **Ranking:**
 1. Normalerweise wird nicht nach Studenten gesucht, sondern gezielt angesprochen
 2. Wenn das Projekt jedoch starten soll wird nach Studenten gesucht. Dann sind ein paar Angaben gewünscht.
@@ -138,6 +160,12 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 * Aufjedenfall, alle sehr wichtig
 * Besonders schön wäre ein hervorgehobener Bereich, in dem man ein gewisses Projekt ausstellen kann, wenn man möchte
   
+**Dozent 6:**
+* Sehr wichtig
+  * Um zu sehen was die Person gemacht hat und sich entwickelt hat
+  * Viele Studenten arbeiten in vielen „gleichen“ Themen / Richtungen
+    * Projekte, die zusammen gehören auch zusammen anzeigen
+
 **Ranking:**
 1. Abgeschlossene Projekte sollen angezeigt werden
 2. Dokumentation anzeigen
@@ -172,6 +200,14 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 * URL Verknüpfung nur zu z.B. verfügbaren Projekten
 * API zu Projekten z.B. für eine Verlinkung auf die Medieninformatikseite
   
+**Dozent 6:**  
+* Vorstellung des Studenten bezüglich Zeit für das Projekt und seiner Zukunft (eher akademisch oder in die Wirtschaft)
+  * Wie viel Zeit hat man
+  * Wie sieht es in der Zukunft aus
+  * Dann erst entscheiden wie das Projekt abläuft (Akademische Zukunft / Firma)
+* Ideenpool
+
 **Ranking:**
 1. Folgenfunktion („follow me“)
 2. Kontaktmöglichkeiten
+3. Ideenpool, wo Studenten Projektvorschläge einreichen können
