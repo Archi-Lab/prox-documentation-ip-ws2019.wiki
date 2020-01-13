@@ -21,4 +21,4 @@ Zu guter letzt ist zu erwähnen, dass die weiteren Microservices von Prox ebenfa
 
 Die größten Vorteile einer NoSQL Datenbank lassen sich in diesem Projekt nicht nutzen, da eine bekannte, sich nach Fertigstellung des Projektes nicht mehr großartig verändernde Datenstruktur ausgearbeitet wurde. Des Weiteren wird die Menge an Daten nach der Einführungsphase ebenfalls stabil bleiben und nicht höher skaliert oder gar auf ein Mehrrechner-Datenbanksystem skaliert werden müssen. 
 
-Auf Grunde dessen wurde entschlossen, eine Relationale Datenbank zu verwenden.
+Aufgrund dessen wurde entschlossen, eine Relationale Datenbank zu verwenden.
