@@ -23,7 +23,7 @@ Tasks, die mit Code in Verbindung stehen, gelten als „done“, wenn die nachst
 2.	Anforderungen die aus der Task-Beschreibung hervorgehen wurden umgesetzt
 3.	Code wurde dokumentiert (im Source Code)
 4.	Der Code wurde ins Repository hochgeladen 
-5.      Build läuft durch, REST-End-Points sind auf dem Archilab-Server erreichbar
+1. Build läuft durch, REST-End-Points sind auf dem Archilab-Server erreichbar
 6.	Unit Tests werden geschrieben und sind erfolgreich (sofern sinnvoll)
 7.	Dokumentation im Repository aktualisiert
 
