@@ -23,12 +23,13 @@ Tasks, die mit Code in Verbindung stehen, gelten als „done“, wenn die nachst
 2.	Anforderungen die aus der Task-Beschreibung hervorgehen wurden umgesetzt
 3.	Code wurde dokumentiert (im Source Code)
 4.	Der Code wurde ins Repository hochgeladen 
-5.	Falls nötig: Unit Tests werden geschrieben und sind erfolgreich (falls nötig)
-6.	Falls nötig: Dokumentation im Repository
+5.      Build läuft durch, REST-End-Points sind auf dem Archilab-Server erreichbar
+6.	Unit Tests werden geschrieben und sind erfolgreich (sofern sinnvoll)
+7.	Dokumentation im Repository aktualisiert
 
 ### Epic
 Ein Epic gilt dann als abgeschlossen, wenn alle dem Epic hinzugefügten Issues (Interviews/Befragung (Dozent), Befragung der Studenten, Code, Sonstiges) abgeschlossen worden sind
 ### Sonstiges
 Sonstige Tasks, die nicht in einer der anderen Kategorien eingeordnet werden können, müssen folgende Kriterien erfüllen:
 1.	Abdeckung der Anforderungen die aus der Task-Beschreibung hervorgehen
-2.	Falls nötig: Ergebnisse in die Dokumentation aufnehmen
+2.	Ergebnisse in die Dokumentation aufnehmen
