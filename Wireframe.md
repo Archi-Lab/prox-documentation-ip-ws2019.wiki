@@ -9,12 +9,12 @@ Die erste Version des Wireframes wird den Befragten vorgelegt. Dadurch soll noch
 Die Profilseite eines Studenten muss man in zwei Sichten einteilen. Einmal in die Sicht für andere Studenten bzw. für Professoren / Dozenten, sowie in die Sicht für die eigene Profilseite. Zunächst wird die Sicht für Professoren und anderen Studenten aufgezeigt. Anschließend die Sicht für die eigene Profilseite.  
 ## Wireframe Studentenseite (Sicht für Professoren / Studenten)
 Auch hier beziehen wir die erste Version des Wireframes auf die Informationen aus den Interviews und der Studentenbefragung.  
-![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Wireframe_Studiprofil_Dozentsicht.jpeg)  
+![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Wireframe_Studiprofil_Profsicht.PNG) 
 Über dieses Wireframe wird ebenfalls erneut Feedback von den Befragten eingeholt. Im nächsten Schritt wird die finale Fassung für die Profilsicht erstellt.  
 [Wireframe Version 2.0]  
 [Verbesserungen des Wireframes erklären]
 ## Wireframe Studentenseite (Sicht auf die eigene Profilseite)
 Wie bereits oben beschrieben, bezieht sich das Wireframe auf die Informationen aus den Interviews mit den Professoren und der Studentenbefragung. Jedoch werden wir diesmal nur ein Wireframe erstellen. Dieses gleichzeitig mit einen bereits erstellten Klickprototypen, der im Rahmen einer Bachelorarbeit erstellt wurde und [hier](https://www.figma.com/proto/K42Q8UIOjjF2LNKtWbokgyUE/PROX?node-id=52%3A0&scaling=contain) zu finden ist, vergleichen. Damit ergibt sich folgende finale Fassung.  
-![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Wireframe_Studiprofil_Studisicht.png)  
+![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Wireframe_Studiprofil_Studisicht.png)
 Im Großen und Ganzen haben wir den Klickprototypen soweit übernommen. Zwei Änderungen wurden jedoch eingefügt. Der Sprechstundenkalender vom jeweiligen Ansprechpartner wurde entfernt, da man den jeweiligen Ansprechpartner per E-Mail anschreiben muss. Dadurch erhält man einen neuen Termin. Die Sprinttermine werden vorher von beiden Seiten abgeklärt und eingefügt.  
 Außerdem wurde ein Button "Profilinformationen bearbeiten" eingefügt. Damit kann ein Student seine Profilinformationen  ändern. Dies ist wichtig, da man ansonsten nur einmal die eigenen Daten eingeben kann.
