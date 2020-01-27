@@ -29,6 +29,7 @@ Die Nachteile von Proctractor sind (Quelle 2.1):
 Die Vorteile von Proctractor sind (Quelle 2.1):
 * die Anwendung wird vor dem Start von Tests synchronisiert
 * wenn man weiß, wie es geht, dann funktioniert es ganz gut
+* Protractor wartet auf den Browser, falls dieser noch offene Aufgaben hat und arbeitet anschließend automatisch weiter (Quelle 2.2)
 
 ## Fazit
 Zwar überwiegen die Vorteile von Selenium in unserem Vergleich. Trotzdem werden wir zunächst Proctractor ausprobieren, da es für Angular Anwendungen entwickelt worden ist. Jedoch werden wir das Testtool wechseln, wenn wir auf großartige Probleme stoßen oder das Einrichten zu viel Zeit in Anspruch nimmt.   
@@ -38,4 +39,5 @@ Zwar überwiegen die Vorteile von Selenium in unserem Vergleich. Trotzdem werden
 1.1 [https://www.qytera.de/testing-solutions/selenium-testautomatisierung](https://www.qytera.de/testing-solutions/selenium-testautomatisierung) letzte Nutzung: 24.01.2020  
 1.2 [https://www.qfs.de/qf-test/web-testen/testautomatisierung-selenium-vs-qf-test.html](https://www.qfs.de/qf-test/web-testen/testautomatisierung-selenium-vs-qf-test.html) letzte Nutzung: 24.01.2020  
 2. Proctractor:  
-2.1 [https://www.solvistas.com/blog/wie-funktioniert-e2e-testing-fuer-angular/](https://www.solvistas.com/blog/wie-funktioniert-e2e-testing-fuer-angular/) Stand: Februar 2018, letzte Nutzung: 20.01.2020
+2.1 [https://www.solvistas.com/blog/wie-funktioniert-e2e-testing-fuer-angular/](https://www.solvistas.com/blog/wie-funktioniert-e2e-testing-fuer-angular/) Stand: Februar 2018, letzte Nutzung: 20.01.2020  
+2.2 [https://www.protractortest.org/#/](https://www.protractortest.org/#/) letzte Nutzung: 27.01.2020
