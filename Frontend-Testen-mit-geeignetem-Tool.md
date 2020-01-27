@@ -24,11 +24,14 @@ Zunächst muss die Anwendung lauffähig sein, nur dann kann Protractor die Tests
 Zum Schluss werden Vor- und Nachteile von Protractor ausgelistet.  
 Die Nachteile von Proctractor sind (Quelle 2.1):
 * keine Recording Funktion
-* es gibt Methoden im Framework, die nicht implementiert sind  
+* es gibt Methoden im Framework, die nicht implementiert sind (Stand Februar 2018)  
   
 Die Vorteile von Proctractor sind (Quelle 2.1):
 * die Anwendung wird vor dem Start von Tests synchronisiert
 * wenn man weiß, wie es geht, dann funktioniert es ganz gut
+
+## Fazit
+Zwar überwiegen die Vorteile von Selenium in unserem Vergleich. Trotzdem werden wir zunächst Proctractor ausprobieren, da es für Angular Anwendungen entwickelt worden ist. Jedoch werden wir das Testtool wechseln, wenn wir auf großartige Probleme stoßen oder das Einrichten zu viel Zeit in Anspruch nimmt.   
 
 ### Quellen
 1. Selenium:  
