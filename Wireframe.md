@@ -26,7 +26,24 @@ Außerdem wurde ein Button "Profilinformationen bearbeiten" eingefügt. Damit ka
 **Dozent 1:**
 * Links auf andere Seiten
 
-## Studierendenprofil
+**Dozent 2:**
+* Aktive Projekte sollten ganz oben auf der Seite sein
+
+## Studentenprofil
 
 **Dozent 1:**
 * Status nur interessant für Studierende, welche nach anderen Studierenden suchen
+
+**Dozent 2:**
+*Profil löschen Funktion integrieren
+*"Status" zu global
+*Feld: Interessenbereich
+
+## Studentenseite (Sicht auf die eigene Profilseite)
+
+**Dozent 1:**
+* Prox ist kein Projektmanagementtool
+
+**Dozent 2:**
+*Prox ist kein Projektmanagementtool, nur eine Börse zum Teambuilding
+*Studenten sind keine aktiven Stakeholder
