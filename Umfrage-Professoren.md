@@ -33,6 +33,10 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 * größere Reichweite
 * Überblick über Studenten (ob sie geeignet sind)
 
+**Dozent 7:**
+* Gute Erreichbarkeit/Reichweite
+* Pool mit allen Projekten
+
 **Ranking:**
 1. Reichweite vergrößern
 2. Standard und zentrale Anlaufstelle
@@ -70,7 +74,11 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 * Feedback Projektunabhängig
   * Das möchte Professor X…
   * Das geht nicht beim Professor X…
-  
+ 
+**Dozent 7:**
+* Themengebiete
+* aktive und vergangene Projekte
+
 **Ranking:**
 1. Persönliche Daten
 2. Bereich der Tätigkeit
@@ -102,6 +110,11 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 * Einmal erzeugen
   * Einmal viel Aufwand, danach gar nicht mehr
   
+**Dozent 7:**
+* Möglichst kein Aufwand
+* Daten per API vorausfüllen
+* Verlinkung von ILIAS-Profilseite
+
 **Ranking:**
 1. Initial 10-45 Minuten (daher nur eine kurze Zeit)
 2. Das Profil sollte sich am besten selbständig aktualisieren, jedoch sollte der Professor einmal im Semester ebenfalls daran erinnert werden.  
@@ -133,7 +146,11 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
 * Ja
   * Projekte benötigen Studenten mit einem bestimmten Profil
   * Studenten sind sehr vielschichtig und nicht alle geeignet. Wenn die Kernkompetenzen fehlen ist der Student nicht der richtige
-  
+ 
+ **Dozent 7:**
+* Allgemein positive Meinung
+* Studenten finden, welche im gleichen Kurs/WPF waren
+
 **Ranking:**
 1. Normalerweise wird nicht nach Studenten gesucht, sondern gezielt angesprochen
 2. Wenn das Projekt jedoch starten soll wird nach Studenten gesucht. Dann sind ein paar Angaben gewünscht.
@@ -165,6 +182,10 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
   * Um zu sehen was die Person gemacht hat und sich entwickelt hat
   * Viele Studenten arbeiten in vielen „gleichen“ Themen / Richtungen
     * Projekte, die zusammen gehören auch zusammen anzeigen
+
+**Dozent 7:**
+* Sehr wichtig, vor allem verfügbare Projekte
+* Optional Verlinkung/PDF mit Info zu fertigem Projekt
 
 **Ranking:**
 1. Abgeschlossene Projekte sollen angezeigt werden
@@ -206,6 +227,12 @@ Um die Bedürfnisse der Professoren an der neuen PROX Seite zu ermitteln, wurden
   * Wie sieht es in der Zukunft aus
   * Dann erst entscheiden wie das Projekt abläuft (Akademische Zukunft / Firma)
 * Ideenpool
+
+**Dozent 7:**
+* Ähnliche Projekte finden
+* Projekte verknüpfen
+* Anzeige der Mitglieder eines Projekts
+* Wichtige Infos/Interessen/abgeschlossene Module auf Studentenprofil
 
 **Ranking:**
 1. Folgenfunktion („follow me“)
