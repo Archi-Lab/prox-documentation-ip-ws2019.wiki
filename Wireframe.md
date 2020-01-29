@@ -18,3 +18,15 @@ Wie bereits oben beschrieben, bezieht sich das Wireframe auf die Informationen a
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Wireframes/Wireframe_Studiprofil_Studisicht.png)
 Im Großen und Ganzen haben wir den Klickprototypen soweit übernommen. Zwei Änderungen wurden jedoch eingefügt. Der Sprechstundenkalender vom jeweiligen Ansprechpartner wurde entfernt, da man den jeweiligen Ansprechpartner per E-Mail anschreiben muss. Dadurch erhält man einen neuen Termin. Die Sprinttermine werden vorher von beiden Seiten abgeklärt und eingefügt.  
 Außerdem wurde ein Button "Profilinformationen bearbeiten" eingefügt. Damit kann ein Student seine Profilinformationen  ändern. Dies ist wichtig, da man ansonsten nur einmal die eigenen Daten eingeben kann.
+
+# Feedback zu den Wireframes
+
+## Lehrendenprofil
+
+**Dozent 1:**
+* Links auf andere Seiten
+
+## Studierendenprofil
+
+**Dozent 1:**
+* Status nur interessant für Studierende, welche nach anderen Studierenden suchen
