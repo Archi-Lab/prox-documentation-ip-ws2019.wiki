@@ -35,9 +35,9 @@ Außerdem wurde ein Button "Profilinformationen bearbeiten" eingefügt. Damit ka
 * Status nur interessant für Studierende, welche nach anderen Studierenden suchen
 
 **Dozent 2:**
-*Profil löschen Funktion integrieren
-*"Status" zu global
-*Feld: Interessenbereich
+* Profil löschen Funktion integrieren
+* "Status" zu global
+* Feld: Interessenbereich
 
 ## Studentenseite (Sicht auf die eigene Profilseite)
 
@@ -46,4 +46,4 @@ Außerdem wurde ein Button "Profilinformationen bearbeiten" eingefügt. Damit ka
 
 **Dozent 2:**
 * Prox ist kein Projektmanagementtool, nur eine Börse zum Teambuilding
-*Studenten sind keine aktiven Stakeholder
+* Studenten sind keine aktiven Stakeholder
