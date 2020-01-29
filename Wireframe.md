@@ -45,5 +45,5 @@ Außerdem wurde ein Button "Profilinformationen bearbeiten" eingefügt. Damit ka
 * Prox ist kein Projektmanagementtool
 
 **Dozent 2:**
-*Prox ist kein Projektmanagementtool, nur eine Börse zum Teambuilding
+* Prox ist kein Projektmanagementtool, nur eine Börse zum Teambuilding
 *Studenten sind keine aktiven Stakeholder
