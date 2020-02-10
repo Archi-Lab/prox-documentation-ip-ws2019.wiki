@@ -32,3 +32,9 @@ Für die Datenbanktabellen der Professoren haben wir folgendes Schema herausgear
 
 
 ### Studenten
+
+## Daten von der TH Webseite voreinfügen
+Leider wird diese Option nicht funktioniern, da wir keinen Zugriff auf die Datenbank erhalten werden. Damit müssen die Dozenten alle Angaben ihrer Person per Hand eingeben und können nicht von der TH Webseite gezogen werden.  Untenstehend die Antwort von der zuständigen Behörde.  
+E-Mail vom 03.02.2020
+"Das System verfügt leider über keine API. Die Daten werden aus einem Quellsystem in eine Datenbank geschrieben und von dort auf die Webseite ausgespielt.  
+Leider können wir auch keinen Zugriff auf das Quellsystem (IDM) oder die Zwischendatenbank zur Verfügung stellen."
