@@ -9,16 +9,15 @@ Auf der rechten Seite der Ansicht wird der Name, Profilbild, Tags und Kontaktinf
   
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Views/Dozentenseite_Profildaten%C3%84ndern_Editor.jpg)  
 (Abb 2: Editor um Profildaten zu ändern)
-## Frontend Dozentenseite (Sicht auf alle betreuten Projekte mit Aufgaben)
-[Bild der Seite einfügen]  
-(Abb 3: Ansicht für Dozenten / Professoren auf alle betreuten Projekte)
+## Frontend Dozentenseite (Sicht auf alle betreuten Projekte mit Aufgaben)  
 Diese Anischt ist neu hinzugekommen. Wir sind der Meinung, dass ein Dozent / Professor eine Übersicht für alle betreuten Projekte benötigt. Diese Ansicht ist ähnlich aufgebaut, wie die Ansicht für Studenten auf deren eigene Profilseite.  
-Auf der Seite sieht der Dozent / Professor alle Projekte die aktuell laufen. Außerdem sieht er den aktuellen Stand der Projekte, da der Student die jeweiligen Arbeitsschritte als beendet markiert.
+Auf der Seite sieht der Dozent / Professor alle Projekte die aktuell laufen. Außerdem sieht er den aktuellen Stand der Projekte, da der Student die jeweiligen Arbeitsschritte als beendet markiert.  
+Nach Rücksprache mit den jeweiligen Stackholdern werden wir diese Ansicht nicht weiter verfolgen. Prox soll nach der Meinung der Stackholder nur eine Projektbörse sein und nicht das Projekt an sich regeln.  
 # Frontend Studentenseite
 In der Studentsicht haben wir uns ebenfalls für zwei Ansichten entschieden. Die erste Ansicht zeigt, wie ein Dozent / Professor und andere Studenten ein Profil sehen. In der zweiten Ansicht sieht man die eigene Profilseite.
 ## Frontend Studentenseite (Sicht für Professoren / Studenten)
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Views/Studentenseite_Profilansicht.JPG)  
-(Abb 4: Ansicht für Dozenten / Professoren und anderen Studenten auf die eigene Profilseite)  
+(Abb 3: Ansicht für Dozenten / Professoren und anderen Studenten auf die eigene Profilseite)  
 Diese Ansicht zeigt das Profil eines Studenten. Der Student kann dort seinen Studiengang, den Schwerpunkt (falls vorhanden), sein Semester und seinen Status ändern. Die ersten beiden Punkte können nur einmal pro Semester geändert werden. Das Semster soll halbjährlich aktualisiert werden. Im Status gibt der Student an, ob er gerade ein Projekt sucht, angefangen oder keins sucht. Dadurch können die Professoren eine Liste erhalten, wo alle suchenden Studenten enthalten sind.  
 Anschließend kann der Student im Feld "Über mich" sich vorstellen. Hier sollte sich der Student kurz vorstellen, sowie Interessengebiete auflisten. Es dient als ersten Anhaltspunkt für Professoren oder anderen Studenten, ob die jeweilige Person zum Projekt passen könnte.  
 Im Feld "Qualifikationen" kann der Student seine bisherigen Erfahrungen und Qualifikationen auflisten.  
@@ -26,8 +25,9 @@ Zum Schluss der Seite werden alle abgeschlossenen Projekte des Studenten angezei
 Auf der rechten Teilseite hat der Student die Chance ein Profilbild, Tags und Kontaktinformationen anzugeben.
 ## Frontend Studentenseite (Sicht auf die eigene Profilseite)
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Views/Studentenseite_eigeneAnsicht.JPG)  
-(Abb 5: Ansicht für Studenten auf die eigene Profilseite)  
+(Abb 4: Ansicht für Studenten auf die eigene Profilseite)  
 In dieser Ansicht wird der jeweilige Student mit "Hallo" und seinem Namen begrüßt. Anschließend werden alle laufenden Projekte aufgelistet. Jedes laufende Projekt hat einen Titel, wo der Modulname drin steht. Danach kommt ein kurzer prägnanter Satz über das Projekt. Dahinter folgen die Tags zum Projekt.  
 Nun wird das Feld in zwei Bereiche gegliedert. Auf der linken Seite stehen die Arbeitsschritte, die der Student selbständig durchstreichen (gilt als erledigt) kann. Dadurch erhält der Student einen Überblick über die bisherige Arbeit und die noch zu erledigen Arbeit. Hinter jedem Arbeitsschritt steht entweder ein Deadline Termin oder die Dauer des Arbeitsschrittes. Auf diese Option können sich die Studenten und der Professor selbständig einigen.  
 Auf der rechten Seite steht der nächste Besprechungstermin mit dem jeweiligen Ansprechpartner. Bei den Ansprechpartnern, meistens Professoren oder Dozenten, werden die Kontaktinformationen mit angezeigt.  
-Zum Schluss der Ansicht werden alle bereits abgeschlossenen Projekte angezeigt.
+Zum Schluss der Ansicht werden alle bereits abgeschlossenen Projekte angezeigt.  
+Nach Rücksprache mit den jeweiligen Stackholdern werden wir diese Ansicht nicht weiter verfolgen. Prox soll nach der Meinung der Stackholder nur eine Projektbörse sein und nicht das Projekt an sich regeln.
