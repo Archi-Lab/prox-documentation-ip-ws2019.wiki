@@ -31,3 +31,13 @@ Nun wird das Feld in zwei Bereiche gegliedert. Auf der linken Seite stehen die A
 Auf der rechten Seite steht der nächste Besprechungstermin mit dem jeweiligen Ansprechpartner. Bei den Ansprechpartnern, meistens Professoren oder Dozenten, werden die Kontaktinformationen mit angezeigt.  
 Zum Schluss der Ansicht werden alle bereits abgeschlossenen Projekte angezeigt.  
 Nach Rücksprache mit den jeweiligen Stackholdern werden wir diese Ansicht nicht weiter verfolgen. Prox soll nach der Meinung der Stackholder nur eine Projektbörse sein und nicht das Projekt an sich regeln.
+
+# Professorsuche
+Damit die Profile der Professoren auch gefunden werden, muss es einen Bereich geben, wo man nach den Professoren suchen kann. Dafür wurde im Menübar ein Button "Professoren" eingefügt (siehe Abbildung 5).  
+![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Menuebar_Professorensuche.JPG)  
+(Abb 5: Menübar mit Professorensuche)  
+Klickt man diesen Button an, so gelangt man auf die Professorensuche.  
+![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Professorensuche.JPG)  
+(Abb 6: Professorensuche)  
+Auf dieser Seite werden zunächst alle Professoren angezeigt (siehe Abbildung 6). Möchte man nach einem bestimmten Professor suchen, so kann man im Suchfeld einen Teil oder den kompletten Namen eingeben. Dadurch werden die Professoren gefiltert.  
+Außerdem gelangt man von hier auf die jeweiligen Profile. Durch einen klick auf "Details" wird man auf die entsprechende Profilseite weitergeleitet.
