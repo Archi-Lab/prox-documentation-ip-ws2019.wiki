@@ -37,7 +37,39 @@ Für die Datenbanktabellen der Professoren und Studenten haben wir folgendes Sch
 * Der Student hat zusätzlich noch einige Attribute zur Angabe seiner Person und zum "werben" wie Studiengang, Schwerpunkt, Status, Qualifikation, Erledigte Module und Erledigte Aufgaben.
 
 ## Daten von der TH Webseite voreinfügen
-Leider wird diese Option nicht funktionieren, da wir keinen Zugriff auf die Datenbank erhalten werden. Damit müssen die Dozenten alle Angaben ihrer Person per Hand eingeben und können nicht von der TH Webseite gezogen werden.  Untenstehend die Antwort von der zuständigen Behörde.  
-E-Mail vom 03.02.2020  
+Leider wird diese Option nicht funktionieren, da wir keinen Zugriff auf die Datenbank erhalten werden. Damit müssen die Dozenten alle Angaben ihrer Person per Hand eingeben und können nicht von der TH Webseite gezogen werden.  
+Als Erstes wird der Text von uns aufgezeigt.  
+E-Mail vom 11.12.2019:  
+"Sehr geehrte Damen und Herren,  
+  
+im Rahmen unserers Informatikprojekts entwickeln meine Gruppe und ich unter Betreuung von Prof. Bente im Archi - Lab die Projektbörse 'Prox' weiter.  
+Unsere Aufgabe ist es, diese um die Funktion der Professorenprofile zu erweitern. So soll jedem Professor seine eigene Profilseite zur Verfügung gestellt werden. Bei unseren Umfragen und Befragungen ist uns nun aufgefallen, dass viele Professoren sich wünschen würden einen möglichst geringen Initial- und Pflegeaufwand für die Profile aufzuwenden. Um dies umzusetzen haben wir in Betracht gezogen bereits vorhandene Informationen in unsere Datenbank einzuspeisen. Diese würen wir von den bereits vorhandenen Professorenprofilen von der Homepage der TH - Köln beziehen und somit Redundanz verhindern.  
+  
+Unsere Frage an dieser Stelle ist, ob und inwieweit es möglich wäre einen Lesezugriff auf die Datenbank zu erhalten, auf der die oben genannten Informationen liegen.  
+Wenn ja könnten wir uns auf diesem Wege bereits Informationen wie z.B. Name, Foto und Raum besorgen. Des Weiteren stellt sich uns auch die Frage, ob eine Einspeisung dann einmal Initial durchgeführt werden sollte oder ob regelmäßig aktualisiert werden soll. Was diesen Punkt betrifft werden wir weitere Rücksprache mit Prof. Bente halten, sobald uns klar ist ob dieser Ansatz technisch überhaupt möglich ist.  
+  
+Vielen Dank und liebe Grüße,  
+Marco Marienhagen"  
+  
+
+Untenstehend die Antwort von der zuständigen Behörde (Support).  
+E-Mail vom 20.12.2019:  
+"Aus datenschutzrechtlichen Gründen können wir leider keinen Zugriff auf die Datenbank einrichten / erlauben."  
+  
+Erneute E-Mail von uns.  
+E-Mail vom 23.12.2019:  
+"Bezug auf Ticketnummer 1912/0807  
+Sehr geehrte Damen und Herren,  
+  
+wir können den Aspekt des Datenschutzes nachvollziehen. Nach genauerer Überlegung kam uns folgende Idee:
+Beim initialen Erstellen des Profils, geben wir dem Nutzer (Professoren) die Möglichkeit, selbst zu entscheiden, ob die Daten aus der bereits vorhandenen Datenbank kommen (von der TH-Homepage) oder ob sie diese manuell eingeben möchten.  
+Bei der Auswahl der ersten Möglichkeit, muss der Nutzer bestätigen, dass er die Datenschutzvereinbarung gelesen hat und akzeptiert (einmaliges bestätigen). Die Datenschutzvereinbarung würden wir dann von Ihnen bekommen, damit dort alle relevanten Punkte abgedeckt sind, die für Sie wichtig sind.  
+  
+Wir möchten an dieser Stelle erwähnen, dass bis zum Zeitpunkt des GoLive Testdaten ausreichend sind und wir somit keinen Zugriff auf die echten Daten benötigen.  
+Außerdem stellen wir uns eher vor, eine API von Ihnen zu bekommen und keinen direkten Datenbankzugriff. Leider haben wir dies in der letzten Mail nicht ausreichend kommuniziert.  
+Gerne würden wir diesbezüglich auch einen Termin für ein persönliches Gespräch mit Ihnen vereinbaren."  
+  
+Erneute E-Mail vom Support.  
+E-Mail vom 06.02.2020:  
 "Das System verfügt leider über keine API. Die Daten werden aus einem Quellsystem in eine Datenbank geschrieben und von dort auf die Webseite ausgespielt.  
 Leider können wir auch keinen Zugriff auf das Quellsystem (IDM) oder die Zwischendatenbank zur Verfügung stellen."
