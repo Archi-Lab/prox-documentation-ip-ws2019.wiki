@@ -29,11 +29,11 @@ Für die Datenbanktabellen der Professoren und Studenten haben wir folgendes Sch
   
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/ERD.PNG)
   
-* Die IDs der Beiden Entitäten werden von einer Abstract Entity als UUID erzeugt.
+* Die IDs der Beiden Entitäten werden als UUID erzeugt.
 * Beide besitzen auch eine Keycloak_ID, welche zur Identifizierung bei der Anmeldung benötigt wird.
 * Der Professor hat die Attribute Name, Titel, Adresse, Straße, PLZ, Raum, Telefonnummer, E-Mail, Sprechzeiten und Bild damit man ihn Identifizieren und Kontaktieren kann.
-* Beim Studenten sind die Attribute zum Identifizieren und Kontaktieren Name, Telefonnummer und E-Mail
-* Beide Entitäten haben zusätzlich noch ein Beschreibungsfeld, mit dem sie sich kurz vorstellen können. Außerdem haben beide TAGs, mit denen man sie in Verbindung bringen kann. 
+* Beim Studenten sind die Attribute zum Identifizieren und Kontaktieren bloß Name, Telefonnummer und E-Mail
+* Beide Entitäten haben zusätzlich noch ein Beschreibungsfeld, mit dem sie sich kurz vorstellen können. Außerdem haben beide TAGs, mit denen man sie fachlich in Verbindung bringen kann. 
 * Der Student hat zusätzlich noch einige Attribute zur Angabe seiner Person und zum "werben" wie Studiengang, Schwerpunkt, Status, Qualifikation, Erledigte Module und Erledigte Aufgaben.
 
 ## Daten von der TH Webseite voreinfügen
