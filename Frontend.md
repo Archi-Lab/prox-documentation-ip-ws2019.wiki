@@ -12,7 +12,7 @@ Auf der rechten Seite der Ansicht wird der Name, Profilbild, Tags und Kontaktinf
 ## Frontend Dozentenseite (Sicht auf alle betreuten Projekte mit Aufgaben)  
 Diese Anischt ist neu hinzugekommen. Wir sind der Meinung, dass ein Dozent / Professor eine Übersicht für alle betreuten Projekte benötigt. Diese Ansicht ist ähnlich aufgebaut, wie die Ansicht für Studenten auf deren eigene Profilseite.  
 Auf der Seite sieht der Dozent / Professor alle Projekte die aktuell laufen. Außerdem sieht er den aktuellen Stand der Projekte, da der Student die jeweiligen Arbeitsschritte als beendet markiert.  
-Nach Rücksprache mit den jeweiligen Stackholdern werden wir diese Ansicht nicht weiter verfolgen. Prox soll nach der Meinung der Stackholder nur eine Projektbörse sein und nicht das Projekt an sich regeln.  
+Nach Rücksprache mit den jeweiligen Stackholdern werden wir diese Ansicht nicht weiter verfolgen. Prox soll nach der Meinung der Stackholder nur eine Projektbörse sein und nicht die Projekte verwalten.  
 # Frontend Studentenseite
 In der Studentsicht haben wir uns ebenfalls für zwei Ansichten entschieden. Die erste Ansicht zeigt, wie ein Dozent / Professor und andere Studenten ein Profil sehen. In der zweiten Ansicht sieht man die eigene Profilseite.
 ## Frontend Studentenseite (Sicht für Professoren / Studenten)
@@ -30,7 +30,7 @@ In dieser Ansicht wird der jeweilige Student mit "Hallo" und seinem Namen begrü
 Nun wird das Feld in zwei Bereiche gegliedert. Auf der linken Seite stehen die Arbeitsschritte, die der Student selbständig durchstreichen (gilt als erledigt) kann. Dadurch erhält der Student einen Überblick über die bisherige Arbeit und die noch zu erledigen Arbeit. Hinter jedem Arbeitsschritt steht entweder ein Deadline Termin oder die Dauer des Arbeitsschrittes. Auf diese Option können sich die Studenten und der Professor selbständig einigen.  
 Auf der rechten Seite steht der nächste Besprechungstermin mit dem jeweiligen Ansprechpartner. Bei den Ansprechpartnern, meistens Professoren oder Dozenten, werden die Kontaktinformationen mit angezeigt.  
 Zum Schluss der Ansicht werden alle bereits abgeschlossenen Projekte angezeigt.  
-Nach Rücksprache mit den jeweiligen Stackholdern werden wir diese Ansicht nicht weiter verfolgen. Prox soll nach der Meinung der Stackholder nur eine Projektbörse sein und nicht das Projekt an sich regeln.
+Nach Rücksprache mit den jeweiligen Stackholdern werden wir diese Ansicht nicht weiter verfolgen. Prox soll nach der Meinung der Stackholder nur eine Projektbörse sein und nicht die Projekte verwalten.
 
 # Professorsuche
 Damit die Profile der Professoren auch gefunden werden, muss es einen Bereich geben, wo man nach den Professoren suchen kann. Dafür wurde im Menübar ein Button "Professoren" eingefügt (siehe Abbildung 5).  
