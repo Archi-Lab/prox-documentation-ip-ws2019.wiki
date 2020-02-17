@@ -21,7 +21,8 @@ In der Studentsicht haben wir uns ebenfalls für zwei Ansichten entschieden. Die
 Diese Ansicht zeigt das Profil eines Studenten. Der Student kann dort seinen Studiengang, den Schwerpunkt (falls vorhanden), sein Semester und seinen Status ändern. Die ersten beiden Punkte können nur einmal pro Semester geändert werden. Das Semster soll halbjährlich aktualisiert werden. Im Status gibt der Student an, ob er gerade ein Projekt sucht, angefangen oder keins sucht. Dadurch können die Professoren eine Liste erhalten, wo alle suchenden Studenten enthalten sind.  
 Anschließend kann der Student im Feld "Über mich" sich vorstellen. Hier sollte sich der Student kurz vorstellen, sowie Interessengebiete auflisten. Es dient als ersten Anhaltspunkt für Professoren oder anderen Studenten, ob die jeweilige Person zum Projekt passen könnte.  
 Im Feld "Qualifikationen" kann der Student seine bisherigen Erfahrungen und Qualifikationen auflisten.  
-Zum Schluss der Seite werden alle abgeschlossenen Projekte des Studenten angezeigt.  
+Zum Schluss der Seite sollten alle abgeschlossenen Projekte des Studenten angezeigt werden. Dieses Feature werden wir allerdings nicht mehr hinzufügen, da die Projekte kein Attribut haben, mit dem man den Projekten Studenten zuweisen kann. Da dies auch in die Zuständigkeit des Project-Services fällt und die Zeit uns langsam knapp wird, werden wir dies auch nicht ausbessern. Dies muss aber von einem zukünftigen Team gemacht werden. 
+
 Auf der rechten Teilseite hat der Student die Chance ein Profilbild, Tags und Kontaktinformationen anzugeben.
 ## Frontend Studentenseite (Sicht auf die eigene Profilseite)
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Views/Studentenseite_eigeneAnsicht.JPG)  
