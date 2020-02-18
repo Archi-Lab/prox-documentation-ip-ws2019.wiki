@@ -1,7 +1,6 @@
 # Wireframe Dozentenseite  
 Um die erworbenen Informationen aus der Studentenbefragung und den Interviews mit den Dozenten zu visualisieren, fertigten wir ein Wirframe an. Dieses Wireframe bezieht sich einzig auf die Profilseite eines Dozenten / Professoren.  
 ![Abb 1: Wireframe für die Dozentenseite. Version 1.0](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Wireframes/Wireframe%201.0.PNG)  
-  
 Das Wireframe wird den Befragten vorgelegt. Dadurch soll nochmal ein Feedback zum Wireframe erhalten werden.  
 
 # Wireframe Studentenseite
