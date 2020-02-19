@@ -12,6 +12,12 @@ Nach der ersten Version des Wireframes wurde eine Feedbackrunde mit verschiedene
 **Dozent 3:**
 * Aktive Projekte sollten ganz oben auf der Seite sein
 
+**Dozent 4:**
+* Vorstellfeld nach unten, da nicht so wichtig wie Projekte
+
+**Dozent 5:**
+* Möglichkeit, nur angebotene Projekte anzuzeigen
+
 ## Wireframe Studentenseite (Sicht für Dozenten / Studenten)
 **Dozent 1:**
 * Wie geht es weiter mit dem Student (Einstellung des Studierenden zum Projekt)?
@@ -24,7 +30,15 @@ Nach der ersten Version des Wireframes wurde eine Feedbackrunde mit verschiedene
 * Profil löschen Funktion integrieren
 * "Status" zu global
 * Feld: Interessenbereich
-    
+
+**Dozent 4:**
+* gut, aber zu umfangreich
+* Bild nicht nötig
+
+**Dozent 5:**
+* Status entfernen
+* Matrikelnummer für Dozenten sichtbar
+
 ## Wireframe Studentenseite (Sicht auf die eigene Profilseite)
 **Dozent 1:**
 * gut
@@ -35,3 +49,9 @@ Nach der ersten Version des Wireframes wurde eine Feedbackrunde mit verschiedene
 **Dozent 3:**
 * Prox ist kein Projektmanagementtool, nur eine Börse zum Teambuilding
 * Studenten sind keine aktiven Stakeholder
+
+**Dozent 4:**
+* Zu umfangreich, würde Projektmanagementfunktionen nicht nutzen
+
+**Dozent 5:**
+* Würde Funktion nicht nutzen, da zu viel Aufwand
