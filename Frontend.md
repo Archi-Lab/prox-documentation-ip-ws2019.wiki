@@ -47,6 +47,20 @@ Außerdem gelangt man von hier auf die jeweiligen Profile. Durch einen klick auf
   
 # Studentensuche
 Auch hier wurde im Menübar ein Button "Studenten" eingefügt, damit Studenten gefunden werden können (siehe Abbildung 8).  
-[Bild von Menübar]  
+![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Views/Men%C3%BCbar_Studentensuche.JPG)  
+(Abb 8: Menübar mit Studentensuche)  
 Standardmäßig werden alle Studenten angezeigt. Die suchende Person kann nach Name und Status filtern. Anschließend gelangt man mit einem klick auf "Details" auf die entsprechende Studentenseite.  
-(Bild von der Studentenseite)
+![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Views/Studentensuche.JPG)  
+(Abb 9: Studentensuche)
+
+# Neue Klassen
+## Student - list
+Wie der Name bereits sagt, wird hier die Studentenliste verarbeitet.
+## Professor - list
+In der Klasse wird die Professorenliste verarbeitet.
+## User - profile
+In dieser Klasse werden alle User verarbeitet. Beide User laufen in diesem Fall über eine Ansicht.
+## User - profile - dialog
+Wir haben uns entschieden unterschiedliche Editoren zu erstellen, da ein Professor (User) andere Daten eingibt, als ein Student.
+## Student - profile - dialog
+Wie bereits oben beschrieben, haben wir uns für unterschiedliche Editoren entschieden. Ein Student kann z.B. sein Studiengang und seinen Status angeben. Dies kann ein Professor nicht.
