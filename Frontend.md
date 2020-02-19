@@ -43,4 +43,10 @@ Klickt man diesen Button an, so gelangt man auf die Professorensuche.
 ![](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/blob/master/Professorensuche.JPG)  
 (Abb 7: Professorensuche)  
 Auf dieser Seite werden zunächst alle Professoren angezeigt (siehe Abbildung 7). Möchte man nach einem bestimmten Professor suchen, so kann man im Suchfeld einen Teil oder den kompletten Namen eingeben. Dadurch werden die Professoren gefiltert.  
-Außerdem gelangt man von hier auf die jeweiligen Profile. Durch einen klick auf "Details" wird man auf die entsprechende Profilseite weitergeleitet.
+Außerdem gelangt man von hier auf die jeweiligen Profile. Durch einen klick auf "Details" wird man auf die entsprechende Profilseite weitergeleitet.  
+  
+# Studentensuche
+Auch hier wurde im Menübar ein Button "Studenten" eingefügt, damit Studenten gefunden werden können (siehe Abbildung 8).  
+[Bild von Menübar]  
+Standardmäßig werden alle Studenten angezeigt. Die suchende Person kann nach Name und Status filtern. Anschließend gelangt man mit einem klick auf "Details" auf die entsprechende Studentenseite.  
+(Bild von der Studentenseite)
