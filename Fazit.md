@@ -1,5 +1,8 @@
 # Fazit
-
+Zum Anfang des Projektes sollten zwei feste Termine angesetzt. Jedoch stellte sich eine große Schwierigkeit bei der Terminplanung da. Dadurch war ein gemeinsames Arbeiten nur sehr selten möglich. Durch einen Sprach- und Textchat konnten zumindest alle immer digital dabei sein. Trotzdem wurde das gemeinsame Arbeiten in einem Raum bevorzugt, da bei der digitalen Lösung ein großes Ablenkungspotential vorhanden war. Zusätzlich war die Arbeitsteilung kompliziert, da die Gruppe die Größe des Projektes nicht händeln konnte.  
+Die Projektteilnehmer fanden es interessant in der Praxis mit einer Microservice-Architektur zu arbeiten. Diese Architektur war allen vorher nur aus den Vorlesungen bekannt.  
+Anschließend stellte uns TypeScript vor erneuten Herausforderungen, da im Studium keine Skriptsprache gelehrt wird. Aus diesem Grund musste das Team, insbesondere die Gruppe Frontend, sich erstmal mit TypeSkript vertraut machen.  
+Zuletzt sind wir gespannt, wie sich PROX in der nächsten Zeit weiter entwickelt. 
 
 # Zukunftsaussicht (TODO)
 * Die Verbindung von Studenten und Projekten sollte hergestellt werden, damit die Projekte den jeweiligen Studenten zugeordnet werden können.
@@ -11,3 +14,4 @@
 * Die Studenten möchten gerne ihr Profil auch auf "privat" stellen können. Dadurch hätten nur Professoren die Möglichkeit die Profilseite zu sehen.
 * Die "Follow" Funktion bei Professoren könnte hinzugefügt werden.
 * Ein Ideenpool erstellen, wo Studenten Projektvorschläge reinstellen können.
+* Bug im Userprofil. 
