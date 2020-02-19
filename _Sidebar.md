@@ -7,3 +7,4 @@
   4.1 [Frontend Testen mit geeignetem Tool](Frontend-testen-mit-geeignetem-tool)  
   4.2 [Feedback Dozenten](https://github.com/Archi-Lab/prox-documentation-ip-ws2019/wiki/Feedback-Dozenten)
 5. [Backend](backend)
+6. [[Definition of done]]
