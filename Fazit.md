@@ -14,4 +14,4 @@ Zuletzt sind wir gespannt, wie sich PROX in der nächsten Zeit weiter entwickelt
 * Die Studenten möchten gerne ihr Profil auch auf "privat" stellen können. Dadurch hätten nur Professoren die Möglichkeit die Profilseite zu sehen.
 * Die "Follow" Funktion bei Professoren könnte hinzugefügt werden.
 * Ein Ideenpool erstellen, wo Studenten Projektvorschläge reinstellen können.
-* Bug im Userprofil. Die Module werden nicht angezeigt.
+* Bug im Userprofil. Die Module werden auf der eigenen Profilseite nicht richtig angezeigt. Jedoch werden sie geladen und sind anklickbar.
